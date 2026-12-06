@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0101-symmetric-tree) |
+| [0110-balanced-binary-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0101-symmetric-tree) |
+| [0110-balanced-binary-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0133-clone-graph](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0199-binary-tree-right-side-view) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0101-symmetric-tree) |
+| [0110-balanced-binary-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
