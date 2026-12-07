@@ -14,16 +14,20 @@
  * }
  */
 class Solution {
-    public Integer prev;
-    public boolean isValidBST(TreeNode root) {
-        prev=null;
-        return inOrder(root);
+    boolean f = true;
+    public boolean valid(TreeNode node, int[] prev) {
+        if (node == null)
+            return true;
+        boolean v1 = valid(node.left, prev);
+        if (f || prev[0] < node.val) {
+            f = false;
+            prev[0] = node.val;
+        }else return false;
+        boolean v2 = valid(node.right, prev);
+        return v1 & v2;
     }
-    public boolean inOrder(TreeNode root){
-        if(root==null) return true;
-        if(!inOrder(root.left)) return false;
-        if(prev!=null&& root.val<=prev) return false;
-        prev=root.val;
-        return inOrder(root.right);
+    public boolean isValidBST(TreeNode root) {
+        int[] prev=new int[1];
+        return valid(root,prev);
     }
 }
