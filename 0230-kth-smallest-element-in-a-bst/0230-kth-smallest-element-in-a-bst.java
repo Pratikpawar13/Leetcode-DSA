@@ -14,15 +14,21 @@
  * }
  */
 class Solution {
-    public ArrayList<Integer> inOrder(TreeNode root,ArrayList<Integer> arr){
-        if(root==null) return arr;
-        inOrder(root.left,arr);
-        arr.add(root.val);
-        inOrder(root.right,arr);
-        return arr;
+    int count =0;
+    int ans=0;
+    public void inOrder(TreeNode root,int k){
+        if(root==null) return;
+        inOrder(root.left,k);
+        count++;
+        if(k==count){
+            ans=root.val;
+            return;
+        }
+        inOrder(root.right,k);
+        
     }
     public int kthSmallest(TreeNode root, int k) {
-        ArrayList<Integer> nums=inOrder(root,new ArrayList<>());
-        return nums.get(k-1);
+        inOrder(root,k);
+        return ans;
     }
 }
