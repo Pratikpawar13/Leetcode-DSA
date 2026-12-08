@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0695-max-area-of-island) |
+| [0739-daily-temperatures](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0739-daily-temperatures) |
 | [0994-rotting-oranges](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0994-rotting-oranges) |
 | [1207-unique-number-of-occurrences](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/1207-unique-number-of-occurrences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -239,4 +240,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+## Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0739-daily-temperatures) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
