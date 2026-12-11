@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0695-max-area-of-island) |
 | [0739-daily-temperatures](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0739-daily-temperatures) |
+| [0875-koko-eating-bananas](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0994-rotting-oranges) |
 | [1207-unique-number-of-occurrences](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/1207-unique-number-of-occurrences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0300-longest-increasing-subsequence](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0875-koko-eating-bananas](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0875-koko-eating-bananas) |
 | [0938-range-sum-of-bst](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0938-range-sum-of-bst) |
 ## Dynamic Programming
 |  |
