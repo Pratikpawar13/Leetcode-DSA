@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0208-implement-trie-prefix-tree) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0853-car-fleet) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
