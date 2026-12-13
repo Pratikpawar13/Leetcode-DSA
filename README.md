@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0039-combination-sum) |
 | [0055-jump-game](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0118-pascals-triangle) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0739-daily-temperatures) |
@@ -264,6 +266,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0853-car-fleet) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
