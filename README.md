@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0091-decode-ways) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0091-decode-ways](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0208-implement-trie-prefix-tree) |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0155-min-stack) |
@@ -273,4 +276,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
