@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0595-big-countries](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/0595-big-countries) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1667-fix-names-in-a-table](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/1667-fix-names-in-a-table) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Pratikpawar13/Leetcode-DSA/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Tree
 |  |
